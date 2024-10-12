@@ -4,8 +4,9 @@
   "version": "0.0.0",
   "type": "module",
   "scripts": {
-    "dev": "vite",
-    "build": "tsc -b && vite build",
+    "dev": "node init && vite",
+    "clean": "rm -rf dist",
+    "build": "node init && npm run clean && tsc -b && vite build",
     "lint": "eslint .",
     "preview": "vite preview",
     "cypress:open": "cypress open",
